@@ -1,4 +1,4 @@
-# Keep It Bouncing
+# Bouncy bounce
 
 A small paddle-and-ball game made with Python and pygame. Move the paddle to keep the ball in play. Each successful hit earns one point.
 
@@ -12,7 +12,7 @@ No images, sound files, or other assets are needed.
 
 ## Setup
 
-Save the game code as `bouncing_ball.py`, then open a terminal in that folder.
+Save the game code as `bouncingball.py`, then open a terminal in that folder.
 
 Install pygame:
 
@@ -23,7 +23,7 @@ python -m pip install "pygame>=2.0"
 Run the game:
 
 ```bash
-python bouncing_ball.py
+python bouncingball.py
 ```
 
 If your system uses `python3`, replace `python` with `python3` in both commands.
@@ -65,7 +65,7 @@ python -m pip install "pygame>=2.0"
 
 ### Python cannot find the game file
 
-Check that the file is named `bouncing_ball.py` and that your terminal is open in the folder containing it.
+Check that the file is named `bouncingball.py` and that your terminal is open in the folder containing it.
 
 ### The game cannot open a window
 
